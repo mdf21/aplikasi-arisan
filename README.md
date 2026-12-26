@@ -88,3 +88,8 @@ Built with ❤️ using React Router.
 
 ---
 Data di jamin aman karna hanya tersimpan di local prangkat
+
+---
+## License
+
+[MIT](LICENSE) — © 2026 MDF Media.
